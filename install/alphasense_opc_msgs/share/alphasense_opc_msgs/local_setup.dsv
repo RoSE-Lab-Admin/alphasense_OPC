@@ -1,4 +1,0 @@
-source;share/alphasense_opc_msgs/environment/ament_prefix_path.sh
-source;share/alphasense_opc_msgs/environment/library_path.sh
-source;share/alphasense_opc_msgs/environment/path.sh
-source;share/alphasense_opc_msgs/environment/pythonpath.sh
