@@ -1,0 +1,55 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from alphasense_opc_msgs/msg/OPCHistogram.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module alphasense_opc_msgs {
+  module msg {
+    typedef float float__24[24];
+    typedef float float__4[4];
+    @verbatim (language="comment", text=
+      "msg/OPCHistogram.msg")
+    struct OPCHistogram {
+      @verbatim (language="comment", text=
+        "stamp = time of the read, frame_id = sensor mount")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "particle counts per size bin over sampling_period")
+      float__24 bin_counts;
+
+      @verbatim (language="comment", text=
+        "bin 1/3/5/7 mean time-of-flight (us)")
+      float__4 mtof;
+
+      @verbatim (language="comment", text=
+        "ml/s")
+      float sample_flow_rate;
+
+      @verbatim (language="comment", text=
+        "seconds of data this message covers")
+      float sampling_period;
+
+      @verbatim (language="comment", text=
+        "ug/m^3")
+      float pm1;
+
+      @verbatim (language="comment", text=
+        "ug/m^3")
+      float pm2_5;
+
+      @verbatim (language="comment", text=
+        "ug/m^3")
+      float pm10;
+
+      @verbatim (language="comment", text=
+        "degC")
+      float temperature;
+
+      @verbatim (language="comment", text=
+        "percent 0–100")
+      float relative_humidity;
+    };
+  };
+};

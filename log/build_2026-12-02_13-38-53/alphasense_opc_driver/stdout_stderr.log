@@ -1,0 +1,29 @@
+running egg_info
+creating ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info
+writing ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/PKG-INFO
+writing dependency_links to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/dependency_links.txt
+writing entry points to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/entry_points.txt
+writing requirements to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/requires.txt
+writing top-level names to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/top_level.txt
+writing manifest file '../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/SOURCES.txt'
+reading manifest file '../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/SOURCES.txt'
+writing manifest file '../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build
+creating /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib
+creating /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver
+copying alphasense_opc_driver/npc_o3_driver.py -> /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver
+copying alphasense_opc_driver/__init__.py -> /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver
+running install
+running install_lib
+creating /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver
+copying /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver/npc_o3_driver.py -> /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver
+copying /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver/__init__.py -> /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver
+byte-compiling /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver/npc_o3_driver.py to npc_o3_driver.cpython-312.pyc
+byte-compiling /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/share/ament_index
+creating /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/share/ament_index/resource_index
+error: can't copy 'resource/alphasense_opc_driver': doesn't exist or not a regular file
+creating /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/share/ament_index/resource_index/packages

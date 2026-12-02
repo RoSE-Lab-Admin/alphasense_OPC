@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/PKG-INFO
+writing dependency_links to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/dependency_links.txt
+writing entry points to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/entry_points.txt
+writing requirements to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/requires.txt
+writing top-level names to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/top_level.txt
+reading manifest file '../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/SOURCES.txt'
+writing manifest file '../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/SOURCES.txt'
+running build
+running build_py
+copying alphasense_opc_driver/npc_o3_driver.py -> /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver
+running install
+running install_lib
+copying /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver/npc_o3_driver.py -> /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver
+byte-compiling /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver/npc_o3_driver.py to npc_o3_driver.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info to /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver-0.0.0-py3.12.egg-info
+running install_scripts
+Installing opc_driver script to /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/alphasense_opc_driver
+writing list of installed files to '/home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/install.log'

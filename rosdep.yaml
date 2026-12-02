@@ -1,0 +1,10 @@
+# Custom rosdep rules for pip-only dependencies of alphasense_opc_driver.
+# Registered via /etc/ros/rosdep/sources.list.d/50-alphasense-opc.list
+python3-py-opc-ng-pip:
+  ubuntu:
+    pip:
+      packages: [py-opc-ng]
+python3-pyusbiss-pip:
+  ubuntu:
+    pip:
+      packages: [pyusbiss]

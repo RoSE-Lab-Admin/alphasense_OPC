@@ -1,0 +1,24 @@
+[0.675s] Invoking command in '/home/cameron/rosey_ws/alphasense_OPC/src/alphasense_opc_driver': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages:/home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_msgs/lib/python3.12/site-packages:/home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alphasense_opc_driver build --build-base /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build install --record /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/install.log --install-scripts $base/lib/alphasense_opc_driver --single-version-externally-managed install_data
+[0.904s] running egg_info
+[0.922s] writing ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/PKG-INFO
+[0.923s] writing dependency_links to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/dependency_links.txt
+[0.923s] writing entry points to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/entry_points.txt
+[0.923s] writing requirements to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/requires.txt
+[0.923s] writing top-level names to ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/top_level.txt
+[0.960s] reading manifest file '../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/SOURCES.txt'
+[0.961s] writing manifest file '../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info/SOURCES.txt'
+[0.961s] running build
+[0.961s] running build_py
+[0.961s] copying alphasense_opc_driver/npc_o3_driver.py -> /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver
+[0.961s] running install
+[0.966s] running install_lib
+[0.985s] copying /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build/lib/alphasense_opc_driver/npc_o3_driver.py -> /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver
+[0.986s] byte-compiling /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver/npc_o3_driver.py to npc_o3_driver.cpython-312.pyc
+[0.987s] running install_data
+[0.987s] running install_egg_info
+[1.007s] removing '/home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver-0.0.0-py3.12.egg-info' (and everything under it)
+[1.007s] Copying ../../build/alphasense_opc_driver/alphasense_opc_driver.egg-info to /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages/alphasense_opc_driver-0.0.0-py3.12.egg-info
+[1.008s] running install_scripts
+[1.125s] Installing opc_driver script to /home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/alphasense_opc_driver
+[1.125s] writing list of installed files to '/home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/install.log'
+[1.142s] Invoked command in '/home/cameron/rosey_ws/alphasense_OPC/src/alphasense_opc_driver' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages:/home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_msgs/lib/python3.12/site-packages:/home/cameron/rosey_ws/alphasense_OPC/install/alphasense_opc_driver/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alphasense_opc_driver build --build-base /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/build install --record /home/cameron/rosey_ws/alphasense_OPC/build/alphasense_opc_driver/install.log --install-scripts $base/lib/alphasense_opc_driver --single-version-externally-managed install_data
