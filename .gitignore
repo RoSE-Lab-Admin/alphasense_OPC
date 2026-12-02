@@ -1,6 +1,9 @@
 devel/
 logs/
 build/
+install/
+.vscode/
+log/
 bin/
 lib/
 msg_gen/
